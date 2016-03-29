@@ -1,1 +1,1 @@
-Welcome to the MicroGNC wiki!
+![Auto Pilot Architecture](images/The Pilot Architecture.jpg)
