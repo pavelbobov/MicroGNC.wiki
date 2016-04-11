@@ -17,4 +17,20 @@ Autopilots typically perform three main functions: guidance, navigation, and con
 * *Control* refers to steering control needed to get the vehicle from the currrent to the desired location, velocity, and attitude.
 
 General GN&C principles apply equally to boats, cars, planes, helicopters, rockets, and everything else that moves, can be steered, and has a mission.  
+
+### Instruments
+
+* Sensor drivers
+* Filters
+* Controllers
+* Actuators
+
+...
+
+### Sentences
+
+...
+
+### Message Bus
+
 ![Auto Pilot Architecture](images/The Pilot Architecture.jpg)
