@@ -12,6 +12,8 @@ Autopilots typically perform three main functions: guidance, navigation, and con
 * *Navigation* refers to the determination of the vehicle's current location, velocity, and attitude.
 * *Control* refers to steering control needed to get the vehicle from the currrent to the desired state.
 
+![GN&C System Block Diagram](images/GNC Block Diagram.gif)
+
 MicroGNC library provides a framework for building GN&C systems using microcontrollers. Because it was originally designed for sailboat's autopilot, the library has a bias to the marine domain (just like most of the navigation instruments and navigation per se). The general GN&C principles however apply equally to boats, cars, planes, helicopters, rockets, and everything else that moves, can be steered, and has a mission.
   
 ### Instruments
