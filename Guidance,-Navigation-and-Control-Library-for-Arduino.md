@@ -18,7 +18,7 @@ MicroGNC library provides a framework for building GN&C systems using microcontr
   
 ### Instruments
 
-Arduino is a prototyping platform typically used by DIY enthusiasts who seldom use GN&C products by Boeing, Lockheed Martin and Raytheon. Arduino users typically deal with assorted sensors those do not follow single hardware and software communication protocols such as NMEA or SeaTalk. For example, autopilot for 'Raider of The Pacific' deals with Adafruit Ultimata GPS over serial interface, Motion processing unit MPU 9250 over I2C bus, anemometer RX23U without documented protocol, plus a few potentiometers and hall effect sensors.
+Arduino is a prototyping platform typically for DIY enthusiasts. It is seldom used together with GN&C products by Boeing, Lockheed Martin and Raytheon. Arduino users typically deal with assorted sensors those do not follow single hardware and software communication protocols such as NMEA or SeaTalk. For example, autopilot for 'Raider of The Pacific' deals with Adafruit Ultimata GPS over serial interface, motion processing unit MPU 9250 over I2C bus, anemometer RX23U without documented protocol, plus a few potentiometers and hall effect sensors.
 
 
 * Sensors, such as GPS, inertial measurement unit (IMU), anemometers, etc
