@@ -22,14 +22,14 @@ Arduino is a prototyping platform typically for DIY enthusiasts. It is seldom us
 
 For example, autopilot for 'Raider of The Pacific' deals with Adafruit Ultimate GPS over serial interface (yes, it talks NMEA), 9-axis (Gyro + Accelerometer + Compass) MEMS MotionTracking™ device MPU-9250 over I2C bus, anemometer RX23U with proprietary undocumented protocol, Arduino Motor Shield controlling 2 DC motors, plus a few analog rotation sensors and hall effect sensors.
 
-While the hardware protocols are different, drivers for all these devices can use common software interface. MicroGNC library provides an interface (base class) for such drivers. This interface can be used by sensors and actuators drivers as well as by pure software components such as filters and controllers.
+While the hardware protocols are different, drivers for all these devices can use common software interface. Base class *Instrument* in MicroGNC library provides a simple interface for such drivers. This interface can be used by sensors and actuators drivers as well as by pure software components such as filters and controllers.
 
 ```
 class Instrument {
 protected:
   const char* id;
-public:
   Instrument(const char id[]) : id(id) {}
+public:
   virtual ~Instrument() {}
   const char* getId() { return id; }
   virtual char* getMessage(char[] /* message */, size_t /* maxSize */) { return NULL; }
