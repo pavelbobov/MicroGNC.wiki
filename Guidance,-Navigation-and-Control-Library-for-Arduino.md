@@ -13,6 +13,18 @@ Autopilot is feedback control systems that perform three main functions: guidanc
 ![GN&C System Block Diagram](images/GNC Block Diagram.gif)
 
 MicroGNC library provides a framework for building GN&C systems using microcontrollers. Because it was originally designed for a 'Raider of The Pacific' sailboat autopilot, the library has a bias to the marine domain (just like most of the navigation instruments and navigation as such). The general GN&C principles however apply equally to boats, cars, planes, helicopters, rockets, and everything else that moves, can be steered, and has a mission.
+
+### Sentences
+
+To standardize data exchange between different components of the system, the components must use an agreed-upon data schemas. Sentences are data structures in text format. 
+
+MicroGNC library uses NMEA 0183 sentences format. NMEA 0183 is a proprietary protocol issued by the National Marine Electronics Association for use in boat navigation and control systems. 
+
+So far the library provides helper classes to parse and construct the following NMEA sentences described on publicly available sources, such as [http://www.catb.org/gpsd/NMEA.html](http://www.catb.org/gpsd/NMEA.html):
+
+* RMC - Recommended Minimum Navigation Information
+* WPL - Waypoint Location
+* BWC - Bearing & Distance to Waypoint - Great Circle
   
 ### Instruments
 
@@ -36,10 +48,10 @@ public:
   virtual bool putMessage(const char[] /* message */) { return false; }
 };
 ```
+Each instrument must have a unique string ID that must be passed to Instrument constructor during construction of the subclass instance. Subclasses of *Instrument* override methods getMessage() and putMessage() to read and write string messages from/to the instrument.
 
+So far the library includes two *Instrument* implementations: *StreamTalker* and *CourseComputer*. *StreamTalker* reads and writes sentences starting with '$' character and ending with new line character '\n' from/to the stream passed in the constructor.  *CourseComputer* instrument uses RMC (recommended minimum navigation information) and WPL (waypoint location) NMEA sentences as input to compute BWC sentence (great circle bearing & distance to waypoint).
 ...
-
-### Sentences
 
 ...
 
