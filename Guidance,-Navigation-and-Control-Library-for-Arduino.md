@@ -66,3 +66,6 @@ So far the library includes two *Instrument* implementations: *StreamTalker* and
 
 ### Message Bus
 
+...
+
+### Examples
