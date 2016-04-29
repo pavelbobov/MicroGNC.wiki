@@ -20,6 +20,10 @@ To standardize data exchange between different components of the system, the com
 
 MicroGNC library uses NMEA 0183 sentences format. NMEA 0183 is a proprietary protocol issued by the National Marine Electronics Association for use in boat navigation and control systems. 
 
+Example sentence (RMC - Recommended Minimum Navigation Information):
+
+<code>$GPRMC,123519,A,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*6A</code>
+
 So far the library provides helper classes to parse and construct the following NMEA sentences described on publicly available sources, such as [http://www.catb.org/gpsd/NMEA.html](http://www.catb.org/gpsd/NMEA.html):
 
 * RMC - Recommended Minimum Navigation Information
@@ -44,11 +48,11 @@ protected:
 public:
   virtual ~Instrument() {}
   const char* getId() { return id; }
-  virtual char* getMessage(char[] /* message */, size_t /* maxSize */) { return NULL; }
-  virtual bool putMessage(const char[] /* message */) { return false; }
+  virtual char* getSentence(char[] /* sentence */, size_t /* maxSize */) { return NULL; }
+  virtual bool putSentencee(const char[] /* sentence */) { return false; }
 };
 ```
-Each instrument must have a unique string ID that must be passed to Instrument constructor during construction of the subclass instance. Subclasses of *Instrument* override methods getMessage() and putMessage() to read and write string messages from/to the instrument.
+Each instrument must have a unique string ID that must be passed to Instrument constructor during construction of the subclass instance. Subclasses of *Instrument* override methods getSentence() and putSentence() to read and write sentences from/to the instrument.
 
 So far the library includes two *Instrument* implementations: *StreamTalker* and *CourseComputer*. *StreamTalker* reads and writes sentences starting with '$' character and ending with new line character '\n' from/to the stream passed in the constructor.  *CourseComputer* instrument uses RMC (recommended minimum navigation information) and WPL (waypoint location) NMEA sentences as input to compute BWC sentence (great circle bearing & distance to waypoint).
 ...
