@@ -14,6 +14,11 @@ Autopilot is feedback control systems that perform three main functions: guidanc
 
 MicroGNC library provides a framework for building GN&C systems using microcontrollers. Because it was originally designed for a 'Raider of The Pacific' sailboat autopilot, the library has a bias to the marine domain (just like most of the navigation instruments and navigation as such). The general GN&C principles however apply equally to boats, cars, planes, helicopters, rockets, and everything else that moves, can be steered, and has a mission.
 
+### Primitives
+
+Navigation deals with space and time. The library includes classes *Point* and *Arc* to represent latitude/longitude points and great-circle arc from start to end point. Arc class provides methods to compute great-circle arc length, initial bearing, and signed great-circle distance from a given point a.k.a. cross-track error (XTE).
+
+ To represent dates and times the library uses 'tm' structure similar to the one provided by standard C time.h library.
 ### Sentences
 
 To standardize data exchange between different components of the system, the components must use an agreed-upon data schemas. Sentences are data structures in text format. 
