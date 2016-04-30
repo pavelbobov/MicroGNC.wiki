@@ -54,7 +54,7 @@ public:
   virtual ~Instrument() {}
   const char* getId() { return id; }
   virtual char* getSentence(char[] /* sentence */, size_t /* maxSize */) { return NULL; }
-  virtual bool putSentencee(const char[] /* sentence */) { return false; }
+  virtual bool putSentence(const char[] /* sentence */) { return false; }
 };
 ```
 Each instrument must have a unique string ID that must be passed to Instrument constructor during construction of the subclass instance. Subclasses of *Instrument* override methods getSentence() and putSentence() to read and write sentences from/to the instrument.
