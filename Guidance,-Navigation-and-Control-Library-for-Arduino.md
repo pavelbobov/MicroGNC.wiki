@@ -65,7 +65,8 @@ So far the library includes two *Instrument* implementations: *StreamTalker* and
 ...
 
 ### Bus
-
+...
+![Bus](images/MessageBus.gif)
 ...
 
 ### Examples
