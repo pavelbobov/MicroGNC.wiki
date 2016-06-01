@@ -34,6 +34,7 @@ So far the library provides helper classes to parse and construct the following 
 * RMC - Recommended Minimum Navigation Information
 * WPL - Waypoint Location
 * BWC - Bearing & Distance to Waypoint - Great Circle
+* MWV - Wind Speed and Angle
   
 ### Instruments
 
