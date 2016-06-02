@@ -84,8 +84,16 @@ public:
   void exchange();    
 };
 ```
-...
+
+Monitoring as well as some guidance and control operations could be performed by a remote console. Also in some cases complex control could be offloaded from micro-controller to a more powerful computer. The console or another computer could also use a bus similar to the one used by the vehicle. The two buses could be joined by StreamTalkers connected by radio or satellite channels.  
+
 ![Bus](images/MessageBus.gif)
-...
+
+Standard NMEA console, such as [Full Navigation Console](https://github.com/OlivierLD/fullnmeaconsole) could be used to monitor NMEA data received from the vehicle.
 
 ### Examples
+
+#### Course Computer
+
+#### Sailboat
+[Raider of The Pacific](http://raider1.com) sailboat autopilot.
