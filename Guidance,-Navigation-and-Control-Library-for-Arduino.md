@@ -66,6 +66,9 @@ So far the library includes two *Instrument* implementations: *StreamTalker* and
 ...
 
 ### Bus
+
+In the big world, various instruments that meet the NMEA or SeaTalk standard are physically connected to one central cable, known as a *backbone*. In MicroGNC library the hardware backbone is replaced by software *Bus*.  Bus::exchange() method reads sentences from each instrument subscribed to the bus and broadcasts the messages to all the other instruments.
+ 
 ```
 class Bus {
 protected:
