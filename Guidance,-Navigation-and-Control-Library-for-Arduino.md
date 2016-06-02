@@ -66,6 +66,21 @@ So far the library includes two *Instrument* implementations: *StreamTalker* and
 ...
 
 ### Bus
+```
+class Bus {
+protected:
+  Instrument* instruments[MAX_INSTRUMENTS];
+  size_t      numInstruments;
+public:
+  Bus();
+  Instrument**  getInstruments() { return instruments; }
+  size_t        getNumInstruments() { return numInstruments; }
+  Instrument*   getInstrumentById(char* id);
+  bool subscribe(Instrument* instrument);
+  void broadcast(const char sentence[], const char senderId[]);
+  void exchange();    
+};
+```
 ...
 ![Bus](images/MessageBus.gif)
 ...
