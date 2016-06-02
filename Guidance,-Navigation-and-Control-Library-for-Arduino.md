@@ -89,7 +89,7 @@ Monitoring as well as some guidance and control operations could be performed by
 
 ![Bus](images/MessageBus.gif)
 
-Standard NMEA console, such as [Full Navigation Console](https://github.com/OlivierLD/fullnmeaconsole) could be used to monitor NMEA data received from the vehicle.
+Standard NMEA consoles, such as [Full Navigation Console](https://github.com/OlivierLD/fullnmeaconsole) or [OpenSkipper](http://openskipper.org/) could be used to monitor NMEA data received from the vehicle.
 
 ### Examples
 
