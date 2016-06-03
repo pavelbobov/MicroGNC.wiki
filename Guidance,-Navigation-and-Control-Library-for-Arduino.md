@@ -35,6 +35,7 @@ So far the library provides helper classes to parse and construct the following 
 * WPL - Waypoint Location
 * BWC - Bearing & Distance to Waypoint - Great Circle
 * MWV - Wind Speed and Angle
+* HDG - Heading - Deviation & Variation
   
 ### Instruments
 
