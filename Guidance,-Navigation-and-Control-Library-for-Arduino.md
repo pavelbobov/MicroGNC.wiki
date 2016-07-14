@@ -36,6 +36,7 @@ So far the library provides helper classes to parse and construct the following 
 * BWC - Bearing & Distance to Waypoint - Great Circle
 * MWV - Wind Speed and Angle
 * HDG - Heading - Deviation & Variation
+* RSA - Rudder Sensor Angle
   
 ### Instruments
 
